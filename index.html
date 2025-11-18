@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of Kapil Dangar — Full Stack Developer specializing in modern web experiences."
+    />
+    <title>Kapil Dangar | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <header class="header" id="home">
+      <nav class="nav">
+        <a class="nav__logo" href="#home">Kapil.</a>
+        <button
+          class="nav__toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero reveal">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Hello, I'm</p>
+          <h1 class="hero__heading">Kapil Dangar</h1>
+          <h2 class="hero__subheading">Full Stack Developer</h2>
+          <p class="hero__description">
+            I build thoughtful, high-performing web experiences with modern
+            technologies. From concept to deployment, I focus on clean designs
+            and robust engineering.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Contact Me</a>
+            <a class="btn btn--ghost" href="assets/resume.pdf" download>
+              Download Resume
+            </a>
+          </div>
+          <div class="hero__socials">
+            <a href="https://github.com/" target="_blank" rel="noreferrer"
+              ><i class="bi bi-github"></i
+            ></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"
+              ><i class="bi bi-linkedin"></i
+            ></a>
+            <a href="https://twitter.com/" target="_blank" rel="noreferrer"
+              ><i class="bi bi-twitter-x"></i
+            ></a>
+            <a href="mailto:kapil@example.com"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+        <div class="hero__image">
+          <div class="hero__glow"></div>
+          <img
+            src="assets/profile.jpg"
+            alt="Portrait of Kapil Dangar"
+          />
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section about reveal" id="about">
+        <div class="section__header">
+          <p class="section__eyebrow">About</p>
+          <h2 class="section__title">The Developer Behind the Code</h2>
+          <p class="section__description">
+            Passionate about transforming ideas into performant, accessible web
+            applications. I thrive at the intersection of design and
+            engineering, crafting seamless user experiences.
+          </p>
+        </div>
+        <div class="about__grid">
+          <div class="about__card">
+            <h3>Background</h3>
+            <p>
+              With a strong foundation in full stack development, I deliver
+              scalable solutions using modern tools and frameworks. I enjoy
+              collaborating in cross-functional teams and continuously pushing
+              myself with new challenges.
+            </p>
+          </div>
+          <div class="about__card">
+            <h3>Philosophy</h3>
+            <p>
+              Each project is an opportunity to craft intuitive experiences that
+              leave a lasting impression. I prioritize clean architecture,
+              maintainable code, and meaningful interactions that drive results.
+            </p>
+          </div>
+          <div class="about__card">
+            <h3>Focus Areas</h3>
+            <ul>
+              <li>High-quality UI engineering</li>
+              <li>API-driven architectures</li>
+              <li>Accessibility and performance</li>
+              <li>Automation and CI/CD pipelines</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills reveal" id="skills">
+        <div class="section__header">
+          <p class="section__eyebrow">Skills</p>
+          <h2 class="section__title">Tools & Technologies</h2>
+          <p class="section__description">
+            A curated toolkit combining frontend polish, backend resilience, and
+            DevOps automation for streamlined delivery.
+          </p>
+        </div>
+        <div class="skills__grid">
+          <div class="skills__group">
+            <h3>Frontend</h3>
+            <ul>
+              <li>React / Next.js</li>
+              <li>TypeScript</li>
+              <li>Tailwind / Styled Components</li>
+              <li>Accessibility & UX best practices</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Backend</h3>
+            <ul>
+              <li>Node.js / Express</li>
+              <li>Python / Django</li>
+              <li>REST & GraphQL APIs</li>
+              <li>SQL & NoSQL databases</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>DevOps & Tools</h3>
+            <ul>
+              <li>AWS & Netlify</li>
+              <li>Docker & CI/CD</li>
+              <li>Testing (Jest, Cypress)</li>
+              <li>Agile & Scrum workflows</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Soft Skills</h3>
+            <ul>
+              <li>Product thinking</li>
+              <li>Technical leadership</li>
+              <li>Clear communication</li>
+              <li>Continuous learning</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects reveal" id="projects">
+        <div class="section__header">
+          <p class="section__eyebrow">Projects</p>
+          <h2 class="section__title">Selected Work</h2>
+          <p class="section__description">
+            A few endeavors that highlight my approach to building impactful,
+            production-ready software.
+          </p>
+        </div>
+        <div class="projects__grid">
+          <article class="project__card">
+            <div class="project__image">
+              <img
+                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80"
+                alt="Analytics dashboard"
+              />
+            </div>
+            <div class="project__content">
+              <h3>Insight Dashboard</h3>
+              <p>
+                Comprehensive analytics platform driving data-informed decisions
+                with real-time visualizations and automated reporting.
+              </p>
+              <div class="project__tags">
+                <span>React</span><span>TypeScript</span><span>Node.js</span>
+              </div>
+              <div class="project__links">
+                <a href="#" target="_blank" rel="noreferrer">
+                  Live Demo <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+                <a href="#" target="_blank" rel="noreferrer">
+                  GitHub <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project__card">
+            <div class="project__image">
+              <img
+                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80"
+                alt="E-commerce experience"
+              />
+            </div>
+            <div class="project__content">
+              <h3>Commerce Engine</h3>
+              <p>
+                Scalable e-commerce platform featuring personalized product
+                recommendations and seamless payments.
+              </p>
+              <div class="project__tags">
+                <span>Next.js</span><span>GraphQL</span><span>AWS</span>
+              </div>
+              <div class="project__links">
+                <a href="#" target="_blank" rel="noreferrer">
+                  Case Study <i class="bi bi-file-earmark-text"></i>
+                </a>
+                <a href="#" target="_blank" rel="noreferrer">
+                  GitHub <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project__card">
+            <div class="project__image">
+              <img
+                src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=900&q=80"
+                alt="Mobile productivity app"
+              />
+            </div>
+            <div class="project__content">
+              <h3>Focus Flow</h3>
+              <p>
+                Productivity suite for high-performing teams, delivering
+                realtime collaboration and intelligent task automation.
+              </p>
+              <div class="project__tags">
+                <span>React Native</span><span>Firebase</span><span>Figma</span>
+              </div>
+              <div class="project__links">
+                <a href="#" target="_blank" rel="noreferrer">
+                  Live Demo <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+                <a href="#" target="_blank" rel="noreferrer">
+                  GitHub <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact reveal" id="contact">
+        <div class="section__header">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="section__title">Let’s Build Something Together</h2>
+          <p class="section__description">
+            Ready to collaborate or have a project in mind? Send a message and
+            I’ll get back to you as soon as possible.
+          </p>
+        </div>
+        <form
+          class="contact__form"
+          name="contact"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+        >
+          <input type="hidden" name="form-name" value="contact" />
+          <p class="hidden">
+            <label>
+              Don’t fill this out if you’re human:
+              <input name="bot-field" />
+            </label>
+          </p>
+          <div class="form__grid">
+            <label class="form__field">
+              <span>Name</span>
+              <input type="text" name="name" required aria-required="true" />
+            </label>
+            <label class="form__field">
+              <span>Email</span>
+              <input type="email" name="email" required aria-required="true" />
+            </label>
+            <label class="form__field form__field--full">
+              <span>Message</span>
+              <textarea
+                name="message"
+                rows="5"
+                required
+                aria-required="true"
+              ></textarea>
+            </label>
+          </div>
+          <button class="btn btn--primary" type="submit">
+            Send Message
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <a class="nav__logo footer__logo" href="#home">Kapil.</a>
+          <p>
+            Full Stack Developer blending clean UI engineering with reliable
+            .NET delivery and conversion-focused email experiences.
+          </p>
+        </div>
+        <div class="footer__contact">
+          <h3>Contact</h3>
+          <a href="mailto:kapil@example.com">kapildangar08@gmail.com</a>
+          <a href="tel:+919999999999">+91 99999 99999</a>
+          <span>Available Worldwide (Remote)</span>
+        </div>
+        <div class="footer__social">
+          <h3>Connect</h3>
+          <div class="footer__social-links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"
+              ><i class="bi bi-linkedin"></i
+            ></a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer"
+              ><i class="bi bi-github"></i
+            ></a>
+            <a href="https://twitter.com/" target="_blank" rel="noreferrer"
+              ><i class="bi bi-twitter-x"></i
+            ></a>
+            <a href="mailto:kapil@example.com"
+              ><i class="bi bi-envelope-fill"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__meta">
+        <p>© <span id="current-year"></span> Kapil Dangar. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
